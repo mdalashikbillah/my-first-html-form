@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Form</title>
+
+<style>
+
+body{
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#f2e6ff,hsl(217, 100%, 96%));
+  padding:40px;
+}
+
+form{
+  max-width:500px;
+  margin:auto;
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:25px;
+  color:#333;
+}
+
+div{
+  margin-bottom:15px;
+}
+
+label{
+  display:block;
+  margin-bottom:5px;
+  font-weight:600;
+  color:#444;
+}
+
+input, select{
+  width:100%;
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:14px;
+  transition:0.3s;
+}
+
+input:focus, select:focus{
+  border-color:#2575fc;
+  outline:none;
+  box-shadow:0 0 5px rgba(37,117,252,0.4);
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+  width:auto;
+}
+
+.radio-group label,
+.checkbox-group label{
+  display:inline;
+  margin-right:10px;
+}
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"]{
+  width:auto;
+  padding:10px 18px;
+  border:none;
+  background:linear-gradient(45deg,#3974ff,#ff82f9);
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+input[type="button"]:hover{
+  transform:scale(1.05);
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+fieldset{
+  border:2px solid #2575fc;
+  padding:15px;
+  border-radius:8px;
+}
+
+legend{
+  padding:0 10px;
+  font-weight:bold;
+  color:#2575fc;
+}
+
+</style>
+</head>
+
+<body>
+
+<form>
+
+<h1>Fill the Form</h1>
+
+<div>
+<label for="fullname">Full Name</label>
+<input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+</div>
+
+<div>
+<label for="email">Email</label>
+<input type="email" id="email" name="email" placeholder="youremail@gmail.com">
+</div>
+
+<div>
+<label for="password">Password</label>
+<input type="password" id="password" name="password" placeholder="Password">
+</div>
+
+<div>
+<label for="date">Your Birth Date</label>
+<input type="date" id="date" name="birthdate">
+</div>
+
+<div class="radio-group">
+<p>Select Your Gender</p>
+
+<input type="radio" name="sex" id="male" value="male">
+<label for="male">Male</label>
+
+<input type="radio" name="sex" id="female" value="female">
+<label for="female">Female</label>
+</div>
+
+<div class="checkbox-group">
+<p>Select Your Certificate</p>
+
+<input type="checkbox" name="certificate" id="ssc" value="ssc">
+<label for="ssc">SSC</label>
+
+<input type="checkbox" name="certificate" id="hsc" value="hsc">
+<label for="hsc">HSC</label>
+
+<input type="checkbox" name="certificate" id="diploma" value="diploma">
+<label for="diploma">Diploma</label>
+</div>
+
+<div>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</div>
+
+<div>
+<input type="button" value="Button">
+<input type="range" name="range">
+</div>
+
+<fieldset>
+<legend>Personalia</legend>
+
+<label for="fname">First Name</label>
+<input type="text" id="fname" name="fname" value="Al-Ashik">
+
+<label for="lname">Last Name</label>
+<input type="text" id="lname" name="lname" value="Billah">
+
+<input type="submit" value="Submit">
+</fieldset>
+
+<div>
+<label for="major">Select Your Major</label>
+
+<select name="major" id="major">
+<option value="" disabled selected>--Select One--</option>
+<option value="computer">Computer</option>
+<option value="civil">Civil</option>
+<option value="eee">EEE</option>
+<option value="robotics">Robotics</option>
+</select>
+</div>
+
+<div>
+<label for="myfile">Select a File</label>
+<input type="file" id="myfile" name="myfile">
+</div>
+
+<div>
+<label for="gsearch">Search Google</label>
+<input type="search" id="gsearch" name="gsearch">
+</div>
+
+</form>
+
+</body>
+</html>
